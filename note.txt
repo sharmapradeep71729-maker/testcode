@@ -1,0 +1,11 @@
+align item-cross
+wrap  me conntent neche aa jata hai
+flex-wrap -main axis pe kam krti hai
+align -content -cross axis pe work krta hai
+align self-
+flex-responsib krta hai
+grid bhi responsiv krti hai
+justify content center pe kam krti hao
+
+
+position property.........
